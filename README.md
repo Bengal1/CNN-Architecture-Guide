@@ -1,4 +1,9 @@
 # CNN Architecture Guide with PyTorch
+<h1>
+  CNN Architecture Guide with
+  <img src="assets/pytorch-logo.svg" width="28" align="center">
+  PyTorch
+</h1>
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-CNN-EE4C2C?logo=pytorch&logoColor=white)
