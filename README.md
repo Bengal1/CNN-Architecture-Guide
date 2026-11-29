@@ -1,7 +1,7 @@
 # CNN Architecture Guide with PyTorch
 <h1>
   CNN Architecture Guide with
-  <img src="https://github.com/user-attachments/assets/5cf4070a-e06c-49cc-bf99-05bff08ead5d" width="28" align="center"/>
+  <img src="https://github.com/user-attachments/assets/5cf4070a-e06c-49cc-bf99-05bff08ead5d" width="32" align="center"/>
   PyTorch
 </h1>
 
